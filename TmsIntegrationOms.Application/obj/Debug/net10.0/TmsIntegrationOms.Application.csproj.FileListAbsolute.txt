@@ -1,0 +1,15 @@
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsIntegrationOms.Application.csproj.AssemblyReference.cache
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsIntegrationOms.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsIntegrationOms.Application.AssemblyInfoInputs.cache
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsIntegrationOms.Application.AssemblyInfo.cs
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsIntegrationOms.Application.csproj.CoreCompileInputs.cache
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\bin\Debug\net10.0\TmsIntegrationOms.Application.deps.json
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\bin\Debug\net10.0\TmsIntegrationOms.Application.dll
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\bin\Debug\net10.0\TmsIntegrationOms.Application.pdb
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\bin\Debug\net10.0\TmsIntegrationOms.Domain.dll
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\bin\Debug\net10.0\TmsIntegrationOms.Domain.pdb
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsInteg.0B4B0E16.Up2Date
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsIntegrationOms.Application.dll
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\refint\TmsIntegrationOms.Application.dll
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\TmsIntegrationOms.Application.pdb
+C:\Recursos\Notas\TmsIntegrationOms\TmsIntegrationOms\TmsIntegrationOms.Application\obj\Debug\net10.0\ref\TmsIntegrationOms.Application.dll

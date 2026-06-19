@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ptQKb4WcEdM=",
+  "success": true,
+  "projectFilePath": "C:\\Recursos\\Notas\\TmsIntegrationOms\\TmsIntegrationOms\\TmsIntegrationOms.Application\\TmsIntegrationOms.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\icc\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512",
+    "C:\\Users\\icc\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.9\\microsoft.extensions.logging.abstractions.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
